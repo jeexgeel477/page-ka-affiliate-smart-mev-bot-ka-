@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart MEV Bot – Ku Bilow Kasbashada Crypto</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 0;
+            color: #1c1c1c;
+        }
+        .page {
+            width: 94%;
+            max-width: 880px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.07);
+        }
+        h1 {
+            color: #0d47a1;
+            font-size: 34px;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+        h2 {
+            color: #0d47a1;
+            font-size: 24px;
+            margin-top: 35px;
+            border-left: 5px solid #0d47a1;
+            padding-left: 10px;
+        }
+        p {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+        img {
+            width: 100%;
+            border-radius: 14px;
+            margin: 22px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        ul {
+            background: #f6f9fc;
+            padding: 18px 22px;
+            border-radius: 12px;
+            border: 1px solid #e0e8f0;
+            margin-top: 15px;
+        }
+        ul li {
+            margin-bottom: 10px;
+            font-size: 16.5px;
+        }
+        .btn-primary {
+            display: inline-block;
+            background: linear-gradient(90deg, #0d47a1, #1976d2);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 10px;
+            font-size: 18px;
+            text-decoration: none;
+            margin-top: 18px;
+            font-weight: 600;
+        }
+        .links a {
+            display: block;
+            background: #eef3f9;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin: 8px 0;
+            text-decoration: none;
+            color: #0d47a1;
+            font-weight: 500;
+            border: 1px solid #d8e2ee;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <h1>Smart MEV Bot – Automation Crypto Trading</h1>
+
+    <p>
+        <strong>Smart MEV Bot</strong> waa bot casri ah oo kuu fududeynaya trading-ka crypto adiga oo aan lahayn khibrad hore.  
+        Waxa uu adeegsadaa AI + MEV strategies si uu kuu siiyo faa’iido joogto ah oo automation ah.
+    </p>
+
+    <!-- SAWIRKA 1 -->
+    <img src="image1.jpg" alt="Smart MEV Bot Screenshot">
+
+    <h2>🔥 Faa’iidooyinka Smart MEV Bot</h2>
+
+    <ul>
+        <li>1️⃣ Uma baahnid inaad u leedahay khibrad trading-ka.</li>
+        <li>2️⃣ Uma baahnid settings adag sida bots-ka kale.</li>
+        <li>3️⃣ <strong>Loss malaha</strong> – faa’iaddu kama imanayso qiimaha coin-ka oo is beddela, waxay ka timaadaa pending transactions ee mempool-ka.</li>
+        <li>4️⃣ Bot-ka waxaad ku activaate-gareyn kartaa hal mar oo keliya $50 (lama iibsanayo package kale sida EazyBot).</li>
+        <li>5️⃣ Lacagta ugu yar ee uu kuugu shaqayn karo waa <strong>$20 laakiin waxa ugu fiican 150$ inaad ku bilowdo 50$ isaga ayaa goosanaya halmar kaliya ayaa lagaa goynayaa hadii aad lacag kale ku shubato lagaama goynayo lacag kale</strong>.</li>
+        <li>6️⃣ Adigaa lacagtaada maamulanaya — markaad rabto ayaad kala bixi kartaa (marka laga reebo contract 180 maalmood).</li>
+        <li>7️⃣ Faa’iidada maalinlaha ah: <strong>0.5% – 2%</strong>.</li>
+        <li>8️⃣ Faa’iidada bil kasta: qiyaastii <strong>33% waxaad ku xisaabisaa faaiidadaada sidan tusaale: 100$*0.33= 33$</strong>.</li>
+        <li>9️⃣ Wuxuu kuu shaqaynayaa <strong>24/7</strong> si joogto ah.</li>
+        <li>🔟 Waxay kuu ogolaanaysaa <strong>compounding</strong> — faa’iidadaada ayaa si toos ah kuu kordhin karta faaiidadaada maalinta xigta.</li>
+    </ul>
+
+    <!-- SAWIRKA 2 -->
+    <img src="image2.jpg" alt="Smart MEV Bot Example">
+
+    <h2>▶️ Casharro Muhiim Ah Waa Muuqaalo Soo Daawo Dhamaantood</h2>
+
+    <div class="links">
+        <a href="https://youtu.be/cJUPiDPZz3E?si=CTh2vDWeyaPikyQd" target="_blank">📌 Smart bot: Dulmar & Review (Video)</a>
+        <a href="https://www.youtube.com/watch?v=7JiA3EaBAys" target="_blank">📌 XMEV BOT - Smart MEV Bot 2025 | Live Proof & Profit Results (October 2025)</a>
+
+        <a href="https://youtu.be/7JiA3EaBAys?si=bCNwO3JtB0AXo5rt" target="_blank">📌 smart bot: Sida Bot-ku u shaqeeyo (Trading Explanation)</a>
+
+        <a href="https://youtu.be/AtUcCGaEtrQ" target="_blank">📌 smart bot: Sida Trust Wallet loo xidhayo</a>
+
+        <a href="https://youtu.be/CVk4BPRYB90" target="_blank">📌 smart bot: Sida Phantom Wallet loo xidhayo</a>
+        <a href="https://www.youtube.com/watch?v=gA4XvE4f2q8" target="_blank">📌 Smart MEV Bot: Habka Diiwaangelinta Ugu Sahlan ee Email-ka!</a>
+
+        <a href="https://youtu.be/2MI90yzbrIY" target="_blank">📌 smart bot: Casharka ka saarista (Withdrawal Guide)</a>
+    </div>
+
+    <h2>🚀 Link Diiwaangelinta (Official)</h2>
+
+    <a class="btn-primary" href="https://www.xmev.io/ai?inviteCode=X84ZO01T" target="_blank">
+        👉 Ku Biir Smart MEV Bot – (Referral Code: X84ZO01T)
+    </a>
+
+    <h2>📞 Contact & Support</h2>
+
+    <div class="links">
+        <a href="https://t.me/jeexgeelchannel" target="_blank">📲 Telegram Channel</a>
+        <a href="https://chat.whatsapp.com/CMh4yemrA7HGELNRwimDNK" target="_blank">📲 WhatsApp Channel</a>
+        <a href="https://t.me/Abshir_exchange" target="_blank">👤 Telegram Profile</a>
+
+    <h1>Talaabooyinka Aad Marayso (Quick Guide)</h1>
+
+    <p>
+        Raac tallaabooyinkan si aad u bilowdo. Waxaad isticmaali kartaa referral link & code-ka hoose:
+    </p>
+
+    <!-- REFERRAL -->
+    <h2>🚀 Diiwaangelin & Referral</h2>
+    <p>Riix link-kan ama geli referral code markaad isdiiwaangelinayso:</p>
+    <span class="code" id="refLink">https://www.xmev.io/ai?inviteCode=X84ZO01T</span>
+
+    <div class="row">
+        <button class="btn" id="openRef">Fur Link</button>
+        <button class="btn-ghost" id="copyRef">Copy Link & Code</button>
+        <span class="code" id="refCode">X84ZO01T</span>
+    </div>
+
+    <h2>📧 Doorashada Habka Diiwaangelinta</h2>
+    <p>Aad bay u wanaagsan tahay inaad isku diiwaangeliso <em>email</em> sababtoo ah waa habka ugu sahlan uguna amniga badan (Email + Password).</p>
+
+    <h2>💼 Ku Xidh Wallet-kaaga</h2>
+    <p>Ku xidh mid ka mid ah wallets: <em>Phantom</em> ama <em>Trust Wallet</em> si aad isu diwaangaliso.</p>
+
+    <h2>🔐 Enable Google Authenticator (2FA)</h2>
+    <p>Ku rakib Google Authenticator ama app 2FA kale, scan QR code ama geli key-ga aad helayso — waa talaabada ugu muhiimsan ee amniga.</p>
+
+    <h2>💵 Ku Shubo Lacag & Activate garee bot</h2>
+    <p>Ku shub lacag akoonkaaga (ugu yaraan $70 marka hore ama $150 si aad u activate-gareyso hal mar). Marka lacagta ku shubto, kici barnaamijka si uu u shaqeeyo.</p>
+
+    </div>
+
+    <div class="footer">© 2025 JeexGeel – All Rights Reserved.</div>
+
+</div>
+
+</body>
+</html>
